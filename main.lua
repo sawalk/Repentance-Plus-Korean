@@ -2,8 +2,8 @@ REPKOR = RegisterMod("Repentance+ Korean", 1)
 local mod = REPKOR
 
 mod.rgon = REPENTOGON
-mod.version = "2.42"
-mod.supportVanilla = "v1.9.7.20"
+mod.version = "2.43"
+mod.supportVanilla = "v1.9.7.22"
 Isaac.DebugString(string.format("[REPKOR] Starting v%s...", mod.version))
 
 mod.isRepentancePlus = REPENTANCE_PLUS or FontRenderSettings ~= nil
